@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Apps</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/second.css" />
+</head>
+<body>
+  <a href="#main" class="skip-to-content visually-hidden" id="skipToContent">Skip to Content</a>
+  <header role="banner">
+    <nav>
+      <div class="logo">Restaurant Apps</div>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="navigation" id="navigation">
+        <li><a href="#main">Home</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="https://www.instagram.com/sultannbl/">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <aside role="complementary">
+    <div class="sidebar" id="sidebar">
+      <button class="sidebar-close" aria-label="Close Sidebar">&times;</button>
+      <ul class="sidebar-navigation">
+        <li><a href="#main">Home</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="https://www.instagram.com/sultannbl/">About Us</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main role="main" id="main">
+    <div class="hero">
+      <button id="prevHero" class="hero-navigation">&lt;</button>
+      <div class="hero-image">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/heros/hero-image_1_small.jpg" id="currentHeroSourceSmall">
+          <source media="(min-width: 601px)" srcset="images/heros/hero-image_1_large.jpg" id="currentHeroSourceLarge">
+          <img id="currentHero" src="images/heros/hero-image_1_large.jpg" alt="Hero Image 1">
+        </picture>
+      </div>
+      <button id="nextHero" class="hero-navigation">&gt;</button>
+    </div>
+
+    <div id="content">
+      <h1 id="home">Explore Restaurant</h1>
+    </div>
+
+    <div class="restaurants"></div>
+  </main>
+
+  <footer id="footer" role="contentinfo" class="footer">
+    <p>2024-05-05 © Sultan Nabil F1946YB117</p>
+    <div class="social-media">
+      <a href="https://www.instagram.com/sultannbl/">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo" width="44" height="44">
+      </a>
+    </div>
+  </footer>
+
+  <script src="/src/scripts/index.js" type="module"></script>
+  <!-- <script src="scripts/index.bundle.js"></script> -->
+</body>
+</html>

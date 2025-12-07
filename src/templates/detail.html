@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Detail</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/styles/main.css" />
+  <link rel="stylesheet" href="/styles/second.css" />
+</head>
+<body>
+  <a href="#main" class="skip-to-content visually-hidden" id="skipToContent">Skip to Content</a>
+  <header role="banner">
+    <nav>
+      <div class="logo">Restaurant Apps</div>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="navigation" id="navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="https://www.instagram.com/sultannbl/">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <aside role="complementary">
+    <div class="sidebar" id="sidebar">
+      <button class="sidebar-close" aria-label="Close Sidebar">&times;</button>
+      <ul class="sidebar-navigation">
+        <li><a href="#main">Home</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="https://www.instagram.com/sultannbl/">About Us</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <main role="main" id="main">
+    <div class="detail-container">
+      <div id="restaurant-name" class="card info-card"></div>
+      <div id="restaurant-image" class="card info-card"></div>
+      <div id="restaurant-address" class="card info-card"></div>
+      <div id="restaurant-city" class="card info-card"></div>
+      <div id="restaurant-description" class="card info-card"></div>
+      <div id="restaurant-menus" class="card menu-container">
+        <h2>Menus</h2>
+        <div id="restaurant-foods" class="menu-card"></div>
+        <div id="restaurant-drinks" class="menu-card"></div>
+      </div>
+      <div id="restaurant-reviews" class="card review-card"></div>
+    </div>
+    <div class="favorite-button-container"></div>
+  </main>
+
+  <footer id="footer" role="contentinfo" class="footer">
+    <p>2024-05-05 © Sultan Nabil F1946YB117</p>
+    <div class="social-media">
+      <a href="https://www.instagram.com/sultannbl/">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram Logo" width="44" height="44">
+      </a>
+    </div>
+  </footer>
+
+  <script src="/src/scripts/detail.js" type="module"></script>
+  <!-- <script src="scripts/detail.bundle.js"></script> -->
+</body>
+</html>
